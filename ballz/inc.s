@@ -1,0 +1,11 @@
+extern InitWindow
+extern SetTargetFPS
+extern SetWindowPosition
+extern WindowShouldClose
+extern BeginDrawing
+extern ClearBackground
+extern DrawCircle
+extern EndDrawing
+extern CloseWindow
+extern GetFrameTime
+extern printf
