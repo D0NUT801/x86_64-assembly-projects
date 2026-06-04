@@ -1,20 +1,24 @@
-# x86_64 Assembly projects collection
+# x86_64 Assembly Projects
 
-⚠️ I AM NOT AN EXPERT IN ASM NOR DO I KNOW WHAT I AM DOING ⚠️ \
-⚠️ The code written for the x86-64 windows architecture ⚠️
+A collection of programs written in x86_64 assembly for Linux.
 
-## Index of all the projects:
+## Projects
 
-| name         | Description                     |
-| :----------- | :------------------------------ |
-| Star Pyramid | Prints a pyradim of asterisks * |
-| ballz        | bouncing balls in RayLib        |
-| fractel      | fractel in the terminal         |
+### ballz
+An interactive graphical demo using RayLib.
+Balls bounce around a window — input handling and animation in raw assembly.
 
+### fractel
+A fractal renderer in assembly.
 
-## Running The Code
+### star pyramid
+Classic star pyramid pattern — output formatting in assembly.
 
-#### go to the folder and run ``` make ``` then run the binary
-
-## Why?
-#### cus i can :)
+## Build
+Each project has a makefile.
+```bash
+cd ballz
+make
+./ballz
+```
+Requires GCC and RayLib on Linux.
